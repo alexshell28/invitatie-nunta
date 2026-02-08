@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Andreea & Andrei</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #ffffff;
+            font-family: "Georgia", serif;
+            scroll-behavior: smooth;
+        }
+
+        .invitation {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .section {
+            min-height: 100vh;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .section img {
+            max-width: 420px;
+            width: 100%;
+            height: auto;
+        }
+
+        .scroll-hint {
+            position: absolute;
+            bottom: 30px;
+            font-size: 14px;
+            color: #999;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 480px) {
+            .section img {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="invitation">
+
+    <!-- MONOGRAM -->
+    <section class="section">
+        <img src="1.jpg" alt="Monogram Andreea si Andrei">
+        <div class="scroll-hint">▼ scroll ▼</div>
+    </section>
+
+    <!-- INVITATIA -->
+    <section class="section">
+        <img src="2.jpg" alt="Invitatie nunta Andreea si Andrei">
+    </section>
+
+</div>
+
+</body>
+</html>
